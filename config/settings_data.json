@@ -9,21 +9,21 @@
  */
 {
   "current": {
-    "logo": "shopify://shop_images/ChatGPT_Image_Jun_21__2026__07_50_39_PM-removebg-preview.png",
+    "logo": "",
     "logo_width": 290,
     "favicon": "shopify://shop_images/image.png",
-    "color_background": "#FDF8F3",
-    "color_text": "#3D1A1A",
-    "color_heading": "#3D1A1A",
-    "color_dark": "#1A0A0F",
+    "color_background": "#FFFFFF",
+    "color_text": "#2A2018",
+    "color_heading": "#201810",
+    "color_dark": "#15110D",
     "color_surface": "#FFFFFF",
-    "color_border": "#E8D8C6",
-    "color_accent": "#BB1E3F",
-    "color_accent_dark": "#8B1A2F",
+    "color_border": "#ECE3D3",
+    "color_accent": "#98733B",
+    "color_accent_dark": "#6F5329",
     "color_accent_contrast": "#FFFFFF",
-    "color_secondary": "#A23C7A",
-    "color_soft": "#FAF0F5",
-    "color_gold": "#C8C8D4",
+    "color_secondary": "#8A6F52",
+    "color_soft": "#FBF8F2",
+    "color_gold": "#CBB78E",
     "heading_scale": 100,
     "page_width": 1280,
     "section_spacing": 72,
@@ -31,24 +31,25 @@
     "content_for_index": []
   },
   "presets": {
-    "Laavvan Pherre": {
+    "Nazakat Fashion": {
       "logo_width": 160,
-      "color_background": "#FDF8F3",
-      "color_text": "#3D1A1A",
-      "color_heading": "#3D1A1A",
-      "color_dark": "#1A0A0F",
+      "color_background": "#FFFFFF",
+      "color_text": "#2A2018",
+      "color_heading": "#201810",
+      "color_dark": "#15110D",
       "color_surface": "#FFFFFF",
-      "color_border": "#E8D8C6",
-      "color_accent": "#BB1E3F",
-      "color_accent_dark": "#8B1A2F",
+      "color_border": "#ECE3D3",
+      "color_accent": "#98733B",
+      "color_accent_dark": "#6F5329",
       "color_accent_contrast": "#FFFFFF",
-      "color_secondary": "#A23C7A",
-      "color_soft": "#FAF0F5",
-      "color_gold": "#C8C8D4",
+      "color_secondary": "#8A6F52",
+      "color_soft": "#FBF8F2",
+      "color_gold": "#CBB78E",
       "heading_scale": 100,
       "page_width": 1280,
       "section_spacing": 72,
-      "card_corner_radius": "4px"
+      "card_corner_radius": "4px",
+      "logo": ""
     }
   }
 }

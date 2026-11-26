@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Laavvan Pherre — base.css
+   Nazakat Fashion — base.css
    Concept 5 palette: cream + mauve + burgundy + diamond silver.
    Luxury Indian bridal boutique — warm, feminine, elegant.
    Tokens come from snippets/css-variables.liquid.
@@ -82,7 +82,7 @@ hr, .rule-silver { border: 0; height: 1px; background: var(--color-silver); opac
   border: 1px solid transparent; border-radius: var(--card-radius); cursor: pointer;
   transition: background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease;
 }
-.button--primary { background-color: var(--color-accent); color: var(--color-accent-contrast); border-color: var(--color-silver); }
+.button--primary { background: var(--gold-texture); background-size: 200% 200%; color: var(--color-accent-contrast); border-color: var(--color-silver); }
 .button--primary:hover { background-color: var(--color-accent-dark); color: #fff; }
 .button--secondary, .button--ghost { background-color: transparent; color: var(--color-accent); border-color: var(--color-accent); }
 .button--secondary:hover, .button--ghost:hover { background-color: var(--color-accent); color: var(--color-accent-contrast); }
@@ -110,7 +110,7 @@ input:focus, textarea:focus, select:focus { outline: 2px solid var(--color-secon
 .skip-to-content:focus { position: fixed; top: 1rem; left: 1rem; z-index: 1000; width: auto; height: auto; clip: auto; clip-path: none; padding: 0.75rem 1.25rem; background: var(--color-accent); color: #fff; border-radius: var(--card-radius); }
 
 /* Announcement bar — burgundy --------------------------------------------- */
-.announcement-bar { background-color: var(--color-accent); color: #fff; text-align: center; font-size: 0.74rem; letter-spacing: 0.14em; }
+.announcement-bar { background: var(--gold-texture); background-size: 200% 200%; color: #fff; text-align: center; font-size: 0.74rem; letter-spacing: 0.14em; }
 .announcement-bar__text { display: block; padding: 0.55rem 1rem; margin: 0; color: #fff; }
 a.announcement-bar__text:hover { color: var(--brand-rose-gold); }
 
@@ -203,7 +203,7 @@ a.announcement-bar__text:hover { color: var(--brand-rose-gold); }
 .price--on-sale .price__current { color: var(--color-secondary); }
 
 /* Editorial strip (quote) — burgundy -------------------------------------- */
-.editorial-strip { background: var(--color-accent); color: #fff; padding-block: clamp(3.5rem, 8vw, 6rem); text-align: center; }
+.editorial-strip { background: var(--gold-texture); background-size: 200% 200%; color: #fff; padding-block: clamp(3.5rem, 8vw, 6rem); text-align: center; }
 .editorial-strip__inner { max-width: 44rem; }
 .editorial-strip__icon { color: var(--color-silver); display: inline-flex; margin-bottom: 1.25rem; }
 .editorial-strip__icon .icon { width: 2.75rem; height: auto; }
