@@ -9,8 +9,8 @@
  */
 {
   "current": {
-    "logo": "",
-    "logo_width": 290,
+    "logo": "shopify://shop_images/Nazakat_Fashion_C3_Gold_Transparent.png",
+    "logo_width": 320,
     "favicon": "shopify://shop_images/image.png",
     "color_background": "#FFFFFF",
     "color_text": "#2A2018",
